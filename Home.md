@@ -1,0 +1,15 @@
+# Tutorial modellazione EXE1
+## Detersivo 
+
+1. Ho creato tre piani e ho disposto all’interno le immagini dell’oggetto secondo le tre viste principali.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/1.PNG)
+2. Per iniziare la modellazione sono partita dal contenitore e ho creato un cilindro prendendo le dimensioni dalla vista dall’alto. ![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/2.PNG)
+3. Ho convertito il cilindro in EDITABLE POLY e attraverso il comando SCALE ho allungato la forma seguendo i contorni della base. ![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/3.PNG)
+4. Sono passata alla vista in _wireframe_ per poter modellare vedendo la foto dell’oggetto in modo da esserne fedele. Dalla vista frontale ho allungato il cilindro lungo l’asse y fino a metà e dopo, utilizzando lo strumento SCALE ho dato all’altra metà una forma conica dato che l’oggetto non aveva una forma regolare dritta.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/4.PNG)
+5. Ho aggiunto dei _loop_ (con il comando SWIFT LOOP) orizzontali in modo da poter avere più vertici e bordi (_edge_) da spostare per seguire la forma del detersivo.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/5.PNG)
+6. Ho spostato i vertici attraverso i comandi MOVE e SCALE e ho delineato la forma dell’oggetto.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/6.PNG)
+7. per creare il buco ho selezionato le facce più o meno corrispondenti su entrambi i lati e con il comando BRIDGE si è venuto a creare il ponte.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/7.PNG)
+8. Ho collegato i vertici interni del buco attraverso il comando CONNECT e li ho spostati in modo da individuare la geometria del manico. Per creare le scanalature sulla superficie ho collegato i vertici che ne seguivano la forma e selezionando tutte le facce interne, con il comando EXTRUDE, le ho spostate leggermente verso l’interno.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/8.PNG)
+9. Per creare le estrusioni sul bordo interno del manico ho spostato i vertici verso l’esterno in maniera alternata.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/9.PNG)
+10. Per fare il tappo ho creato un primo cilindro poi un tronco di cono con il comando SCALE e poi ho ripetuto l’operazione per fare il cilindro più piccolo sopra. Ho inserito inoltre dei _loop_ per ottenere una forma più squadrata. Ho anche applicato il comando TURBOSMOOTH al detersivo per smussare i lati e rendere la forma più fluida.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/10.PNG)
+11. Per ottenere una forma più precisa ho lavorato su metà oggetto in modo da applicare il comando SIMMETRY.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/11.PNG)
+12. Questo è il risultato finale.![](https://github.com/liviaaccolla95/labmod17_ex1/blob/master/img/tutorial/12.PNG)
